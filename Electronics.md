@@ -1,0 +1,1 @@
+I used the [Makerbase DLC32 V2.1](https://github.com/makerbase-mks/MKS-DLC32) as Stepper Motor controller. I don't use the display and as motor-drivers the A4988 do the trick.
