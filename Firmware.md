@@ -1,0 +1,2 @@
+You'll find the firmware for the ESP32 which is built-in the DLC32 controller here: [LaserOrganizer Firmware](https://github.com/JonahPi/LaserOrganizer_ESP32-code).
+The Firmware connects to a MQTT feed on [Adafruit IO](https://io.adafruit.com/). You will have to setup a feed called stepper.position and add the Webhook URl and the API key to the secrets.h file.
